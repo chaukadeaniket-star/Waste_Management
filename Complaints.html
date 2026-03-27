@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Complaints - Smart Municipal Waste Management</title>
+  <link rel="stylesheet" href="stylesheet.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-content">
+      <div class="brand">
+        <h1 class="brand-title">SMART MUNICIPAL WASTE MANAGEMENT</h1>
+        <p class="brand-subtitle">&amp; CITIZEN COMPLAINT PORTAL</p>
+      </div>
+      <button class="btn btn-secondary hidden" id="logoutBtn">Logout</button>
+    </div>
+    <nav class="app-nav hidden" aria-label="Primary">
+      <a class="tab" href="Dashboard.html">Dashboard</a>
+      <a class="tab" href="Waste_Pickup.html">Waste Pickup</a>
+      <a class="tab active" href="Complaints.html">Complaints</a>
+      <a class="tab" href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main class="app-main">
+    <section class="page" id="complaints">
+      <h2 class="page-title">File a Complaint</h2>
+      <p class="page-subtitle">Fill out the form below to report an issue.</p>
+      <form class="form" id="complaintForm">
+        <label class="field">
+          <span>Complaint Type</span>
+          <select required>
+            <option value="">-- Select type --</option>
+            <option value="missed-pickup">Missed pickup</option>
+            <option value="overflowing-bin">Overflowing bin</option>
+            <option value="illegal-dumping">Illegal dumping</option>
+            <option value="other">Other</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Details</span>
+          <textarea rows="6" placeholder="Describe the issue in detail..."></textarea>
+        </label>
+
+        <button class="btn btn-primary" type="submit">Submit Complaint</button>
+      </form>
+
+      <ol class="rules-list">
+        <li>Debris shall not be thrown on public roads.</li>
+        <li>Waste shall be segregated into categories.</li>
+        <li>Waste pickup shall be scheduled online.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>© <span id="year"></span> Smart Municipal Waste Management</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

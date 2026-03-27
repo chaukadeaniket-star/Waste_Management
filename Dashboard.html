@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - Smart Municipal Waste Management</title>
+  <link rel="stylesheet" href="stylesheet.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-content">
+      <div class="brand">
+        <h1 class="brand-title">SMART MUNICIPAL WASTE MANAGEMENT</h1>
+        <p class="brand-subtitle">&amp; CITIZEN COMPLAINT PORTAL</p>
+      </div>
+      <button class="btn btn-secondary hidden" id="logoutBtn">Logout</button>
+    </div>
+    <nav class="app-nav hidden" aria-label="Primary">
+      <a class="tab active" href="Dashboard.html">Dashboard</a>
+      <a class="tab" href="Waste_Pickup.html">Waste Pickup</a>
+      <a class="tab" href="Complaints.html">Complaints</a>
+      <a class="tab" href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main class="app-main">
+    <section class="page" id="dashboard">
+      <h2 class="page-title">Welcome, <span id="userName">John Doe</span></h2>
+      <div class="grid cards">
+        <article class="card">
+          <div class="card-icon">🗑️</div>
+          <h3 class="card-title">Waste Pickup Request</h3>
+          <p class="card-text">Schedule a pickup for your waste items.</p>
+          <a class="btn" href="Waste_Pickup.html">Go to pickup</a>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">⚠️</div>
+          <h3 class="card-title">File a Complaint</h3>
+          <p class="card-text">Report issues in your area to the municipal team.</p>
+          <a class="btn" href="Complaints.html">Report issue</a>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">📜</div>
+          <h3 class="card-title">Municipal Rules</h3>
+          <p class="card-text">View the rules and regulations for waste handling.</p>
+          <a class="btn" href="#rules">View rules</a>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">📍</div>
+          <h3 class="card-title">Track Status</h3>
+          <p class="card-text">See current pickup locations and status updates.</p>
+          <a class="btn" href="#status">View status</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="page" id="status">
+      <h2 class="page-title">Pickup Status</h2>
+      <p class="page-subtitle">Track the progress of your scheduled pickup requests.</p>
+
+      <section class="monitoring">
+        <h3 class="monitoring-title">Tracking Map</h3>
+        <div class="map map--embed" role="region" aria-label="Map showing pickup locations">
+          <a id="openInMaps" class="map-open" href="#" target="_blank" rel="noopener">
+            Open in Maps
+            <span aria-hidden="true">↗</span>
+          </a>
+          <iframe
+            id="googleMapEmbed"
+            class="map-iframe"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+
+      <div class="status-list" id="statusList">
+        <!-- Filled dynamically -->
+      </div>
+    </section>
+
+    <section class="page" id="rules">
+      <h2 class="page-title">Municipal Rules</h2>
+      <p class="page-subtitle">Below are the municipal rules and regulations for waste management.</p>
+      <ol class="rules-list rules-list--large">
+        <li>Debris shall not be thrown on public roads.</li>
+        <li>Waste shall be segregated into categories.</li>
+        <li>Waste pickup shall be scheduled online.</li>
+        <li>Fines will be imposed for violations.</li>
+        <li>E-waste shall be disposed of separately.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>© <span id="year"></span> Smart Municipal Waste Management</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
